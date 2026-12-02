@@ -24,7 +24,12 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Forms\" />
+    <Folder Include="Forms\Catalogos\" />
+    <Folder Include="Forms\Compras\" />
+    <Folder Include="Forms\Inventario\" />
+    <Folder Include="Forms\Reportes\" />
+    <Folder Include="Forms\Ventas\" />
+    <Folder Include="Forms\Seguridad\" />
     <Folder Include="Helpers\" />
     <Folder Include="ViewModels\" />
     <Folder Include="Resources\" />
