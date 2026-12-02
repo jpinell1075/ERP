@@ -1,6 +1,6 @@
 ﻿using System.Data;
 
-namespace ERP.Application.Contracts
+namespace ERP.Aplicacion.Contracts
 {
     public interface IDbConnectionFactory
     {

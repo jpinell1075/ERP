@@ -1,6 +1,5 @@
-using ERP.WinForms.Forms.Seguridad;
-using System.Windows.Forms;
 
+using ERP.WinForms.Forms.Seguridad;
 namespace ERP.WinForms
 {
     internal static class Program

@@ -41,7 +41,7 @@
             // 
             lblTitulo.AutoSize = true;
             lblTitulo.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            lblTitulo.Location = new Point(12, 19);
+            lblTitulo.Location = new Point(12, 17);
             lblTitulo.Name = "lblTitulo";
             lblTitulo.Size = new Size(199, 32);
             lblTitulo.TabIndex = 0;
@@ -50,59 +50,60 @@
             // lblUsuario
             // 
             lblUsuario.AutoSize = true;
-            lblUsuario.Location = new Point(31, 78);
+            lblUsuario.Location = new Point(31, 69);
             lblUsuario.Name = "lblUsuario";
-            lblUsuario.Size = new Size(53, 17);
+            lblUsuario.Size = new Size(47, 15);
             lblUsuario.TabIndex = 1;
             lblUsuario.Text = "Usuario";
             // 
             // txtUsuario
             // 
-            txtUsuario.Location = new Point(31, 98);
+            txtUsuario.Location = new Point(31, 86);
             txtUsuario.Name = "txtUsuario";
-            txtUsuario.Size = new Size(226, 25);
+            txtUsuario.Size = new Size(226, 23);
             txtUsuario.TabIndex = 2;
             // 
             // lblClave
             // 
             lblClave.AutoSize = true;
-            lblClave.Location = new Point(31, 153);
+            lblClave.Location = new Point(31, 135);
             lblClave.Name = "lblClave";
-            lblClave.Size = new Size(74, 17);
+            lblClave.Size = new Size(67, 15);
             lblClave.TabIndex = 3;
             lblClave.Text = "Contraseña";
             // 
             // txtClave
             // 
-            txtClave.Location = new Point(31, 173);
+            txtClave.Location = new Point(31, 153);
             txtClave.Name = "txtClave";
-            txtClave.Size = new Size(226, 25);
+            txtClave.Size = new Size(226, 23);
             txtClave.TabIndex = 4;
             txtClave.UseSystemPasswordChar = true;
             // 
             // btnIngresar
             // 
-            btnIngresar.Location = new Point(31, 222);
+            btnIngresar.Location = new Point(31, 196);
             btnIngresar.Name = "btnIngresar";
-            btnIngresar.Size = new Size(85, 35);
+            btnIngresar.Size = new Size(85, 31);
             btnIngresar.TabIndex = 5;
             btnIngresar.Text = "Ingresar";
             btnIngresar.UseVisualStyleBackColor = true;
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(141, 222);
+            btnSalir.Location = new Point(141, 196);
             btnSalir.Name = "btnSalir";
-            btnSalir.Size = new Size(85, 35);
+            btnSalir.Size = new Size(85, 31);
             btnSalir.TabIndex = 6;
             btnSalir.Text = "Salir";
             btnSalir.UseVisualStyleBackColor = true;
+            btnSalir.Click += btnSalir_Click;
             // 
             // FrmLogin
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(484, 311);
+            ClientSize = new Size(484, 274);
             Controls.Add(btnSalir);
             Controls.Add(btnIngresar);
             Controls.Add(txtClave);

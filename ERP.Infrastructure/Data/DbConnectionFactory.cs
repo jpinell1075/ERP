@@ -1,4 +1,4 @@
-﻿using ERP.Application.Contracts;
+﻿using ERP.Aplicacion.Contracts;
 using Microsoft.Data.SqlClient;
 using System.Data;
 
